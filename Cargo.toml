@@ -1,0 +1,30 @@
+[package]
+name = "df1"
+version = "0.1.0"
+edition = "2021"
+authors = ["DF1 Contributors"]
+description = "A pure Rust library for Allen Bradley's DF1 protocol"
+license = "MPL-2.0"
+repository = "https://github.com/yourusername/df1-rust"
+keywords = ["df1", "allen-bradley", "plc", "industrial", "protocol"]
+categories = ["hardware-support", "protocols"]
+
+[dependencies]
+tokio = { version = "1.40", features = ["full"] }
+tokio-serial = { version = "5.4", default-features = false }
+serde = { version = "1.0", features = ["derive"] }
+serde_bytes = "0.11"
+thiserror = "1.0"
+async-trait = "0.1"
+bytes = "1.7"
+num-traits = "0.2"
+num-derive = "0.4"
+
+[dev-dependencies]
+tokio-test = "0.4"
+proptest = "1.5"
+
+[features]
+default = ["async"]
+async = []
+sync = []
