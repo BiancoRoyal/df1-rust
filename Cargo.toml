@@ -1,0 +1,29 @@
+[package]
+name = "df1-rust"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["DF1 Rust Contributors"]
+description = "A pure Rust library for Allen Bradley's DF1 protocol"
+license = "MIT"
+repository = "https://github.com/yourusername/df1-rust"
+keywords = ["df1", "allen-bradley", "plc", "industrial", "automation"]
+categories = ["network-programming", "embedded"]
+
+[dependencies]
+tokio = { version = "1.40", features = ["full"] }
+tokio-serial = "5.4"
+bytes = "1.7"
+thiserror = "1.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+async-trait = "0.1"
+crc = "3.2"
+
+[dev-dependencies]
+tokio-test = "0.4"
+hex = "0.4"
+pretty_assertions = "1.4"
+
+[features]
+default = []
